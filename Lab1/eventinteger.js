@@ -10,4 +10,4 @@ task.once('start', start);//event and method binding
 task.on('greet', sayHi);//event and method binding
 task.emit('greet', 'Anuj');//annoucement 
 task.emit('greet', 'An');
-task.emit('greet', 'Anj');
+task.emit('greet', 'Anj') ;
