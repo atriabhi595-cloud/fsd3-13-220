@@ -1,0 +1,16 @@
+{
+  "name": "online-food-order-management",
+  "version": "1.0.0",
+  "description": "Online Food Order Management - Node.js HTTP module, FS module and Express.js REST API",
+  "type": "module",
+  "main": "httpServer.js",
+  "scripts": {
+    "http": "node httpServer.js",
+    "express": "node expressApp.js"
+  },
+  "keywords": ["nodejs", "express", "http", "fs", "rest-api"],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
