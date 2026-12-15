@@ -1,11 +1,12 @@
-function book(){
-return (<h1>let us c</h1>
+import BookList from "./components/BookList";
+
+function App() {
+  return (
+    <>
+      <h2>List of Books</h2>
+      <BookList />
+    </>
+  );
 }
-function app() {
-    return (
-        <>
-        <h2>list of the book</h2>
-        <book/>
-</>
-};
-export default app;
+
+export default App;
